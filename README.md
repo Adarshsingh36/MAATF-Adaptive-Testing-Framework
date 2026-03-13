@@ -1,4 +1,3 @@
-﻿# MAATF-Adaptive-Testing-Framework
 # MAATF-Adaptive-Testing-Framework
 # MAATF: ML-Augmented Adaptive Testing Framework
 ### A Framework for Defect Prediction and Cost-Aware Software Testing
