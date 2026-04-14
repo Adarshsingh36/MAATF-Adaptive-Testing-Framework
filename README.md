@@ -322,6 +322,9 @@ This framework supports experimentation in:
 **Adarsh Singh**  
 B.Tech Computer Engineering  
 NMIMS Mumbai  
+**Swapnil Mukherjee**  
+B.Tech Computer Engineering  
+NMIMS Mumbai
 
 Research Interests:
 
